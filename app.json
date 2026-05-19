@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "心轨",
+    "slug": "mindtrack-journal",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": ["**/*"],
+    "extra": {
+      "supabaseUrl": "https://eoscybikttiecgdzwiny.supabase.co",
+      "supabaseAnonKey": "sb_publishable_gcrr2B_nJYClJ0QpN4vAMQ_uAwdlYd8"
+    }
+  }
+}
